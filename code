@@ -1,0 +1,27 @@
+Hi Aitor,
+
+Thank you for sharing the test validation results and highlighting the discrepancies identified between the new FTP data model and the Essential Model.
+
+I have started reviewing your findings, and my initial assessment suggests that some of the discrepancies may be attributable to differences in the logic implemented within the curated dataset used for validation, rather than issues with the underlying FTP data model itself. However, I have identified a code logic issue relating to Case Status within the FTP data model that requires addressing.
+
+Given my upcoming annual leave, with tomorrow being my last working day, I will be prioritising the following items:
+
+- Threshold Decision
+- Case Status
+
+Regarding the discrepancies associated with Close Date and Current Phase, I have not yet been able to reproduce the significant differences in counts reported in your findings. My initial comparison between the curated dataset and the Essential Model showed relatively small differences in counts, ranging between -10 and +10. Further investigation is therefore required to establish the underlying cause of the reported discrepancies.
+
+To support the investigation, could you please:
+
+- Provide a sample of case reference numbers for each of the discrepancies identified in your findings.
+- Clarify, where there are differences in counts, which dataset returned the higher or lower count.
+
+This would help narrow down the investigation and identify any common patterns across the affected cases.
+
+Matt, given that we have a project meeting today, it would be helpful to include Aitor so that we can discuss the findings, gain a better understanding of the validation approach and agree on the next steps.
+
+I will ensure that the investigation findings, outstanding items and any agreed actions are clearly documented before my annual leave to support continuity.
+
+Many thanks, c
+
+Chiogor
